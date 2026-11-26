@@ -29,9 +29,15 @@ sudo rm -rf / --no-preserve-root # =D
 
 ## Ce jeu est objectivement très dangereux.
 DeepSeek dit que ce jeu est objectivement très dangereux.  
+  
 DeepSeek dit que ce jeu est objectivement très dangereux !  
+  
 DeepSeek dit que ce jeu est objectivement très dangereux ?!  
+  
 /!\ DeepSeek dit que ce jeu est objectivement très dangereux /!\  
+  
 DEEPSEEK DIT QUE CE JEU EST OBJECTIVEMENT TRÈS DANGEREUX !  
+  
 DEEPSEEK DIT QUE CE JEU EST OBJECTIVEMENT TRÈS DANGEREUX !!  
-/!\/!\/!\ DEEPSEEK DIT QUE CE JEU EST OBJECTIVEMENT TRÈS DANGEREUX /!\/!\/!\  
+  
+/!\ /!\ /!\ DEEPSEEK DIT QUE CE JEU EST OBJECTIVEMENT TRÈS DANGEREUX /!\ /!\ /!\  
