@@ -27,9 +27,9 @@ evince Le_Destroyer_Vert.pdf
 sudo rm -rf / --no-preserve-root # =D
 ```
 
-## Les Thug'zz peuvent cloner le repo.
-DeepSeek dit que ce jeu est objectivement très dangereux.
-DeepSeek dit que ce jeu est objectivement très dangereux !
+## Ce jeu est objectivement très dangereux.
+. DeepSeek dit que ce jeu est objectivement très dangereux.
+. DeepSeek dit que ce jeu est objectivement très dangereux !
 DeepSeek dit que ce jeu est objectivement très dangereux ?!
 /!\ DeepSeek dit que ce jeu est objectivement très dangereux /!\
 DEEPSEEK DIT QUE CE JEU EST OBJECTIVEMENT TRÈS DANGEREUX !
